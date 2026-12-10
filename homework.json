@@ -1,0 +1,23 @@
+{
+  "book": {
+    "subjects": [],
+    "tasks": [
+      {
+        "title": "Workout",
+        "subject_id": null,
+        "due": "2026-11-17",
+        "priority": "high",
+        "kind": "homework",
+        "notes": "",
+        "checklist": [],
+        "done": true,
+        "done_on": "2026-11-17",
+        "id": "d3a19bdd"
+      }
+    ]
+  },
+  "settings": {
+    "theme": "sunny",
+    "view": "list"
+  }
+}

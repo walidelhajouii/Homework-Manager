@@ -1,0 +1,1 @@
+A bright, friendly homework and exam tracker built in Python with Tkinter. Tasks are grouped into Overdue, Today, This week and Later, with checklists, a calendar view, exam countdowns and a burst of confetti when you finish a task. It can also set due dates to your next lesson from the Timetable app.
